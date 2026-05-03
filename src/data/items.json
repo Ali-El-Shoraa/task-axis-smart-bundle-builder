@@ -1,0 +1,186 @@
+{
+  "items": [
+    {
+      "id": "cpu-1",
+      "name": "Intel Core i5-12400F",
+      "price": 250,
+      "category": "CPU",
+      "image": "https://placehold.co/600x400/png",
+      "incompatibleWith": ["mobo-2", "mobo-4"]
+    },
+    {
+      "id": "cpu-2",
+      "name": "AMD Ryzen 5 5600X",
+      "price": 220,
+      "category": "CPU",
+      "image": "https://placehold.co/600x400/png",
+      "incompatibleWith": ["mobo-1", "mobo-3"]
+    },
+    {
+      "id": "cpu-3",
+      "name": "Intel Core i7-13700K",
+      "price": 410,
+      "category": "CPU",
+      "image": "https://placehold.co/600x400/png",
+      "incompatibleWith": ["mobo-2", "mobo-4"]
+    },
+    {
+      "id": "cpu-4",
+      "name": "AMD Ryzen 9 5900X",
+      "price": 350,
+      "category": "CPU",
+      "image": "https://placehold.co/600x400/png",
+      "incompatibleWith": ["mobo-1", "mobo-3"]
+    },
+    {
+      "id": "mobo-1",
+      "name": "ASUS Prime B660M-A Intel",
+      "price": 150,
+      "category": "Motherboard",
+      "image": "https://placehold.co/600x400/png",
+      "incompatibleWith": ["cpu-2", "cpu-4"]
+    },
+    {
+      "id": "mobo-2",
+      "name": "MSI B550M PRO-VDH AMD",
+      "price": 140,
+      "category": "Motherboard",
+      "image": "https://placehold.co/600x400/png",
+      "incompatibleWith": ["cpu-1", "cpu-3"]
+    },
+    {
+      "id": "mobo-3",
+      "name": "Gigabyte Z790 AORUS ELITE Intel",
+      "price": 260,
+      "category": "Motherboard",
+      "image": "https://placehold.co/600x400/png",
+      "incompatibleWith": ["cpu-2", "cpu-4"]
+    },
+    {
+      "id": "mobo-4",
+      "name": "ASUS ROG Strix X570-E AMD",
+      "price": 300,
+      "category": "Motherboard",
+      "image": "https://placehold.co/600x400/png",
+      "incompatibleWith": ["cpu-1", "cpu-3"]
+    },
+    {
+      "id": "gpu-1",
+      "name": "NVIDIA RTX 4060 Ti",
+      "price": 399,
+      "category": "GPU",
+      "image": "https://placehold.co/600x400/png",
+      "incompatibleWith": []
+    },
+    {
+      "id": "gpu-2",
+      "name": "AMD Radeon RX 6700 XT",
+      "price": 340,
+      "category": "GPU",
+      "image": "https://placehold.co/600x400/png",
+      "incompatibleWith": []
+    },
+    {
+      "id": "ram-1",
+      "name": "Corsair Vengeance 16GB DDR4",
+      "price": 80,
+      "category": "RAM",
+      "image": "https://placehold.co/600x400/png",
+      "incompatibleWith": []
+    },
+    {
+      "id": "ram-2",
+      "name": "G.Skill Trident Z5 32GB DDR5",
+      "price": 160,
+      "category": "RAM",
+      "image": "https://placehold.co/600x400/png",
+      "incompatibleWith": ["mobo-1", "mobo-2"]
+    },
+    {
+      "id": "ssd-1",
+      "name": "Crucial P3 1TB NVMe SSD",
+      "price": 65,
+      "category": "Storage",
+      "image": "https://placehold.co/600x400/png",
+      "incompatibleWith": []
+    },
+    {
+      "id": "ssd-2",
+      "name": "Samsung 990 Pro 2TB",
+      "price": 170,
+      "category": "Storage",
+      "image": "https://placehold.co/600x400/png",
+      "incompatibleWith": []
+    },
+    {
+      "id": "psu-1",
+      "name": "EVGA 600 W1, 80+ WHITE",
+      "price": 55,
+      "category": "Power Supply",
+      "image": "https://placehold.co/600x400/png",
+      "incompatibleWith": ["gpu-1"]
+    },
+    {
+      "id": "psu-2",
+      "name": "Corsair RM850x Gold",
+      "price": 130,
+      "category": "Power Supply",
+      "image": "https://placehold.co/600x400/png",
+      "incompatibleWith": []
+    },
+    {
+      "id": "case-1",
+      "name": "Cooler Master Q300L (Micro-ATX)",
+      "price": 60,
+      "category": "Case",
+      "image": "https://placehold.co/600x400/png",
+      "incompatibleWith": ["mobo-3", "mobo-4"]
+    },
+    {
+      "id": "case-2",
+      "name": "Corsair 4000D Airflow",
+      "price": 105,
+      "category": "Case",
+      "image": "https://placehold.co/600x400/png",
+      "incompatibleWith": []
+    },
+    {
+      "id": "cooler-1",
+      "name": "Cooler Master Hyper 212",
+      "price": 45,
+      "category": "Cooler",
+      "image": "https://placehold.co/600x400/png",
+      "incompatibleWith": []
+    },
+    {
+      "id": "cooler-2",
+      "name": "NZXT Kraken 240 AIO",
+      "price": 120,
+      "category": "Cooler",
+      "image": "https://placehold.co/600x400/png",
+      "incompatibleWith": ["case-1"]
+    }
+  ],
+  "saved_builds": [
+    {
+      "id": "GSOnPJncA7U",
+      "name": "NVIDIA RTX 4060 Ti",
+      "price": 399,
+      "category": "GPU",
+      "image": "https://placehold.co/600x400/png",
+      "incompatibleWith": []
+    }
+  ],
+  "draft_build": {
+    "id": 1,
+    "selectedItems": [
+      {
+        "id": "5wC6wd9NzKw",
+        "name": "NVIDIA RTX 4060 Ti",
+        "category": "GPU",
+        "price": 399
+      }
+    ]
+  },
+  "$schema": "./node_modules/json-server/schema.json"
+}
